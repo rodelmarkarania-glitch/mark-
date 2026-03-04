@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My First Web Page</title>
+
+    <style>
+        body {
+            background-color: #111;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        img {
+            width: 800px;
+            max-width: 90%;
+            border-radius: 10px;
+            margin-top: 40px;
+            transition: transform 0.3s ease;
+        }
+
+        img:hover {
+            transform: scale(1.05);
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            margin-top: 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            background-color: crimson;
+            color: white;
+        }
+
+        button:hover {
+            background-color: darkred;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Main Image -->
+    <img id="mainImage" src="images/B2-Spirit_1000.jpg" alt="Image">
+
+    <p id="username">BABA YAGA</p>
+    <p id="message">Boiler Legend</p>
+
+    <button onclick="changeContent()">Click Me</button>
+
+    <script>
+        let isFirstImage = true;
+
+        function changeContent() {
+
+            const image = document.getElementById("mainImage");
+            const message = document.getElementById("message");
+
+            if (isFirstImage) {
+                image.src = "images/Jass.jpg";
+                image.src = "images/r.PNG"
+                message.innerHTML = "Mga Gwapo sa Boiler 🔥";
+            } else {
+                image.src = "images/B2-Spirit_1000.jpg";
+                message.innerHTML = "Boiler Legend";
+            }
+
+            isFirstImage = !isFirstImage;
+        }
+    </script>
+
+</body>
+</html>
